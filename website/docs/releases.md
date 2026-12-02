@@ -24,7 +24,7 @@ In case you are wondering why all our releases start with `0.0`, read [this FAQ 
 
 :::
 
-###  0.0.27579 [December 1 2026]
+###  0.0.27579 [December 2 2026]
 * Linux ARM is now supported!
 
 ###  0.0.26479 [September 3 2026]
